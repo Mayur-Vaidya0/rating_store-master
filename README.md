@@ -76,5 +76,5 @@ npm start
 
 👨‍💻 Author
 
-Yadneshwar Thorat
+Mayur Vaidya
 
